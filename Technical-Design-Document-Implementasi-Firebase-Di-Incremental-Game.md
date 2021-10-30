@@ -56,7 +56,7 @@ Incremental game biasa disebut dengan game idle atau game clicking yang dimana m
 ***
 
 # 5. Administrative Data
-## 5.1 Other
+> ## 5.1 Other
 |  Item             |  Value         |       Note      |
 |:--------------|:---------:|:-----------:|
 |   Google Firebase            |   Account Google        |    Masuk Menggunakan Acount Google        |
