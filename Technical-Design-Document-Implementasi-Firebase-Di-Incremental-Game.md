@@ -50,7 +50,30 @@
 | Programming Language      | C# |
 
 ***
+# 3. Technical Feature
+## 3.1 Tap/Clicking Objek Koin dan Upgrade
+Pada game, objek koin dapat di tekan atau di tap yang akan menghasilkan penambahan pada koin yang dikumpulkan, dan juga ada fitur upgrade yang juga dapat ditekan yang nantinya akan memberikan efek untuk koin yang dihasilkan pada saat menekan layar bertambah lebih banyak
 
+
+### 3.1.1 Implementasi Tap Text
+> Angka koin yang didapat akan tampil melayang beberapa saat untuk memberi tahu ke pemain berapa banyak koin yang didapat pada saat menekan layar.
+
+
+### **3.1.2 Solution** 
+> Membuat sebuah game script bernama game manager yang nantinya akan mengatur tampilan layar permainan pada saat game dimulai dan menampilkan jumlah koin yang didapat pemain setiap kali menekan layar.
+
+
+
+
+
+## 3.2 Upgrade Yang berguna Untuk Menambah Koin yang Akan didapatkan
+Fitur upgrade ditambahkan untuk mempermudah pemain dalam permainan sehingga terdapat tujuan yang didapat selama memainkan game yaitu untuk mengupgrade dan mendapat lebih banyak koin.
+
+
+### **3.2.1 Implementasi List Upgrade**
+>Menambahkan sebuah tampilan list yang berisi upgrade yang bisa dilakukan dan efek yang akan berpengaruh jika kita melakukan upgrade tersebut serta persyaratan yang harus dipenuhi untuk melakukan upgrade
+
+***
 # 4. Technical Design
 > ## 4.1 Class Diagram
 ![](https://github.com/rifqi804/DILo-IcrementalGame-Firebase/blob/pic/Diagram%20Class.png)
