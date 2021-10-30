@@ -52,6 +52,8 @@ Incremental game biasa disebut dengan game idle atau game clicking yang dimana m
 ***
 
 # 4. Technical Design
+> ## 4.1 Class Diagram
+> ## 4.2 Activity Diagram
 
 ***
 
