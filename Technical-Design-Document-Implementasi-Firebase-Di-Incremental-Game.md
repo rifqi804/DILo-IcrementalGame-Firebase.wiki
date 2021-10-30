@@ -53,7 +53,7 @@ Incremental game biasa disebut dengan game idle atau game clicking yang dimana m
 
 # 4. Technical Design
 > ## 4.1 Class Diagram
-
+![](https://github.com/rifqi804/DILo-IcrementalGame-Firebase/blob/master/Diagram%20Class.png)
 > ## 4.2 Activity Diagram
 
 ***
