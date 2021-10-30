@@ -36,8 +36,7 @@ Incremental game biasa disebut dengan game idle atau game clicking yang dimana m
 
 
 > ## 2.3 Engines & Middleware
-> Game ini dibuat dengan menggunakan Unity2D game engine. 
-> Dan menggunakan firebase sebagai tempat penyimpanan untuk progress dari permainan user.
+ - Game ini dibuat dengan menggunakan Unity2D game engine. Dan menggunakan firebase sebagai tempat penyimpanan untuk progress dari permainan user.
 
 > ## 2.4 File Format
 |         |            |   |
@@ -49,5 +48,26 @@ Incremental game biasa disebut dengan game idle atau game clicking yang dimana m
 | Platform      | Android Mobile    |   
 | ---------------- |:-------------:| 
 | Programming Language      | C# |
+
+***
+
+# 4. Technical Design
+
+***
+
+# 5. Administrative Data
+## 5.1 Other
+|  Item             |  Value         |       Note      |
+|:--------------|:---------:|:-----------:|
+|   Google Firebase            |   Account Google        |    Masuk Menggunakan Acount Google        |
+|  Username             |   Rifqi Andhika Pratama        |   Owner          |
+|  Username             |    mentordga@gmail.com       |     Editor        |
+
+***
+
+# 6. Other Notes
+
+
+
 
 
